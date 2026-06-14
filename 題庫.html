@@ -2,7 +2,7 @@
 <html lang="zh-TW">
 <head>
     <meta charset="UTF-8">
-    <title>關聯式代數 & SQL 題庫</title>
+    <title>關聯式代數 & SQL 隨機題庫</title>
     <style>
         *{box-sizing: border-box; font-family: "微軟正黑體",sans-serif; margin:0; padding:0;}
         body{background:#f5f7fa; padding:20px; max-width:900px; margin:0 auto;}
@@ -18,348 +18,328 @@
     </style>
 </head>
 <body>
-    <h1>關聯式代數 & SQL 綜合題庫</h1>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>1.請問如果關聯表R的值組有3個，關聯表S的值組有2個，則這兩個關聯表進行卡氏積(Cartesian Product; R X S ) 運算結果的關聯表擁有幾個值組？</div>
-        <div class="opt" data-ans="C">A. 5</div>
-        <div class="opt" data-ans="C">B. 3</div>
-        <div class="opt" data-ans="C">C. 6</div>
-        <div class="opt" data-ans="C">D. 2</div>
-        <div class="ans-desc">正確答案：C<br>解析：卡氏積值組數 = R值組數 × S值組數 = 3×2=6</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>2.關於「關聯式代數」的敘述，下列何者錯誤？</div>
-        <div class="opt" data-ans="D">A. 強調如何取得資料的過程</div>
-        <div class="opt" data-ans="D">B. 用來描述如何產生查詢結果的步驟</div>
-        <div class="opt" data-ans="D">C. 較低階的、程序性的、規範性之抽象的查詢語言</div>
-        <div class="opt" data-ans="D">D. 不需明白地指出運算的順序</div>
-        <div class="ans-desc">正確答案：D<br>解析：關聯式代數屬程序性語言，必須明確指定運算順序。</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>3.若在關聯 R中選取想要的欄位A，請問其關聯式代數為何？</div>
-        <div class="opt" data-ans="B">A. RA(π)</div>
-        <div class="opt" data-ans="B">B. πA(R)</div>
-        <div class="opt" data-ans="B">C. Aπ(R)</div>
-        <div class="opt" data-ans="B">D. AR(π)</div>
-        <div class="ans-desc">正確答案：B<br>解析：投影運算語法：π欄位名(關聯表)</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>4.請問下列哪一個關聯式代數運算子是用來從資料表中選選擇出許多「欄位」後，再重新組成一個新的關聯？</div>
-        <div class="opt" data-ans="C">A. 合併</div>
-        <div class="opt" data-ans="C">B. 差集</div>
-        <div class="opt" data-ans="C">C. 投影</div>
-        <div class="opt" data-ans="C">D. 限制</div>
-        <div class="ans-desc">正確答案：C<br>解析：投影(π)：選取欄位(垂直篩選)；限制/選擇(σ)：選取值組(水平篩選)</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>5.若A={1,2,3,4}，B={3,4,5,6}，則A∪B=？</div>
-        <div class="opt" data-ans="C">A. {1,2,5,6}</div>
-        <div class="opt" data-ans="C">B. {3,4}</div>
-        <div class="opt" data-ans="C">C. {1,2,3,4,5,6}</div>
-        <div class="opt" data-ans="C">D. {1,2, }</div>
-        <div class="ans-desc">正確答案：C<br>解析：聯集(∪)取兩集合所有不重複元素</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">複選 1分</span>6.「關聯式代數運算子」中，「投影操作」與「選擇操作」的敘述，下列何者正確？</div>
-        <div class="opt" data-ans="ACD">A. 「投影操作」是用來取得原關聯表R記錄的「垂直」子集合</div>
-        <div class="opt" data-ans="ACD">B. 「投影操作」會使得值組的數目會大於或等於原有關聯的值組數目</div>
-        <div class="opt" data-ans="ACD">C. 「選擇操作」是用來取得原關聯表R記錄的「水平」子集合</div>
-        <div class="opt" data-ans="ACD">D. 「選擇操作」會使得值組的數目會少於或等於原有關聯的值組數目</div>
-        <div class="ans-desc">正確答案：ACD<br>解析：投影可能去除重複值組，數量會 ≤ 原本數量，故B錯誤</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>7.若在關聯 R 中選擇滿足條件P 的所有值組，請問其關聯式代數為何？</div>
-        <div class="opt" data-ans="A">A. σP(R)</div>
-        <div class="opt" data-ans="A">B. RP(σ)</div>
-        <div class="opt" data-ans="A">C. σR(P)</div>
-        <div class="opt" data-ans="A">D. Pσ(R)</div>
-        <div class="ans-desc">正確答案：A<br>解析：選擇(限制)運算語法：σ條件(關聯表)</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>8.請問下列哪一個並非關聯式代數基本運算子？</div>
-        <div class="opt" data-ans="A">A. 交集</div>
-        <div class="opt" data-ans="A">B. 卡氏積</div>
-        <div class="opt" data-ans="A">C. 聯集</div>
-        <div class="opt" data-ans="A">D. 差集</div>
-        <div class="ans-desc">正確答案：A<br>解析：關聯式代數5大基本運算：選擇、投影、卡氏積、聯集、差集；交集可由基本運算組合而成</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>9.下列何者不屬於關聯式代數的運算子？</div>
-        <div class="opt" data-ans="D">A. 合併</div>
-        <div class="opt" data-ans="D">B. 投射</div>
-        <div class="opt" data-ans="D">C. 交集</div>
-        <div class="opt" data-ans="D">D. 連結</div>
-        <div class="ans-desc">正確答案：D</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>10.請問下列哪一個關聯式代數運算子是用來從資料表中選選擇出「值組」後，再重新組成一個新的關聯？</div>
-        <div class="opt" data-ans="A">A. 限制</div>
-        <div class="opt" data-ans="A">B. 合併</div>
-        <div class="opt" data-ans="A">C. 投影</div>
-        <div class="opt" data-ans="A">D. 差集</div>
-        <div class="ans-desc">正確答案：A<br>解析：限制(選擇)負責篩選「值組(列)」</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 2分</span>1.下列何者是用來定義資料庫的結構、欄位型態及長度？</div>
-        <div class="opt" data-ans="C">A. DLL</div>
-        <div class="opt" data-ans="C">B. DML</div>
-        <div class="opt" data-ans="C">C. DDL</div>
-        <div class="opt" data-ans="C">D. DCL</div>
-        <div class="ans-desc">正確答案：C<br>解析：DDL 資料定義語言，負責建立/修改資料庫結構</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 2分</span>2.下列何者不是結構化查詢語言(Structured Query Language, SQL)提供的語言？</div>
-        <div class="opt" data-ans="C">A. DDL</div>
-        <div class="opt" data-ans="C">B. DML</div>
-        <div class="opt" data-ans="C">C. DLL</div>
-        <div class="opt" data-ans="C">D. DCL</div>
-        <div class="ans-desc">正確答案：C<br>解析：SQL包含DDL、DML、DCL、TCL，無DLL</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 2分</span>3.下列何者是用來「操作」資料庫的新增資料、修改資料、刪除資料、查詢資料等功能？</div>
-        <div class="opt" data-ans="D">A. DDL</div>
-        <div class="opt" data-ans="D">B. DLL</div>
-        <div class="opt" data-ans="D">C. DCL</div>
-        <div class="opt" data-ans="D">D. DML</div>
-        <div class="ans-desc">正確答案：D<br>解析：DML 資料操作語言，負責增刪改查</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 2分</span>4.請問下列何者不是DML資料表操作指令？</div>
-        <div class="opt" data-ans="B">A. INSERT</div>
-        <div class="opt" data-ans="B">B. CREATE</div>
-        <div class="opt" data-ans="B">C. UPDATE</div>
-        <div class="opt" data-ans="B">D. DELETE</div>
-        <div class="ans-desc">正確答案：B<br>解析：CREATE 屬DDL(建立資料表)</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 2分</span>5.有關「SQL」的敘述，下列何者錯誤？</div>
-        <div class="opt" data-ans="B">A. 是關聯式資料庫的標準語言</div>
-        <div class="opt" data-ans="B">B. 為大數據資料庫使用的共通語言</div>
-        <div class="opt" data-ans="B">C. Structured Query Language的簡稱</div>
-        <div class="opt" data-ans="B">D. 大部份關聯式資料庫管理系統支援SQL</div>
-        <div class="ans-desc">正確答案：B</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>1.在SQL語言中，SELECT...FROM...WHERE 之 WHERE，其主要的用途為何</div>
-        <div class="opt" data-ans="C">A. 選擇資料庫名稱</div>
-        <div class="opt" data-ans="C">B. 選擇資料表名稱</div>
-        <div class="opt" data-ans="C">C. 選擇資料記錄</div>
-        <div class="opt" data-ans="C">D. 選擇欄位串列</div>
-        <div class="ans-desc">正確答案：C<br>解析：WHERE 依條件過濾資料列(記錄)</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>2.在SQL語言中，關於SELECT指令之敘述，何者錯誤？</div>
-        <div class="opt" data-ans="C">A. From後面接資料表名稱</div>
-        <div class="opt" data-ans="C">B. "*"表示列印出所有的欄位</div>
-        <div class="opt" data-ans="C">C. Having條件式可單獨存在</div>
-        <div class="opt" data-ans="C">D. Where後面要接條件式(它包括了各種運算子)</div>
-        <div class="ans-desc">正確答案：C<br>解析：HAVING 必須搭配 GROUP BY 使用，無法單獨存在</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>3.「SELECT 學號, 姓名, 性別, 科系名稱 系名 FROM 學生資料表」此指令執行結果之顯示欄位為何？</div>
-        <div class="opt" data-ans="B">A. 學號 姓名 性別 科系名稱</div>
-        <div class="opt" data-ans="B">B. 學號 姓名 性別 系名</div>
-        <div class="opt" data-ans="B">C. 學號 姓名 性別 科系名稱 系名</div>
-        <div class="opt" data-ans="B">D. 學號 姓名 性別</div>
-        <div class="ans-desc">正確答案：B<br>解析：欄位 科系名稱 系名 代表設定別名為「系名」</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>4.下列何者可在「銷售表」中查詢「有賣出產品」員工的「編號」？</div>
-        <div class="opt" data-ans="B">A. SELECT COUNT(*) FROM 銷售表</div>
-        <div class="opt" data-ans="B">B. SELECT DISTINCT 編號 FROM 銷售表</div>
-        <div class="opt" data-ans="B">C. SELECT * FROM 銷售表</div>
-        <div class="opt" data-ans="B">D. SELECT 編號 FROM 銷售表</div>
-        <div class="ans-desc">正確答案：B<br>解析：DISTINCT 去除重複編號</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>5.在SQL語言中，請問是使用那一個子句來過濾資料表中的記錄是否符合條件？</div>
-        <div class="opt" data-ans="B">A. SELECT</div>
-        <div class="opt" data-ans="B">B. WHERE</div>
-        <div class="opt" data-ans="B">C. ORDER BY</div>
-        <div class="opt" data-ans="B">D. FROM</div>
-        <div class="ans-desc">正確答案：B</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>6.如果想查詢「學生成績表」中「成績」不及格名單，請問下列何者是正確指令？</div>
-        <div class="opt" data-ans="B">A. SELECT * FROM 學生成績表 WHERE 成績<=60</div>
-        <div class="opt" data-ans="B">B. SELECT * FROM 學生成績表 WHERE NOT 成績>=60</div>
-        <div class="opt" data-ans="B">C. SELECT * FROM 學生成績表 WHERE NOT 成績>60</div>
-        <div class="opt" data-ans="B">D. SELECT 成績<>60 FROM 學生成績表</div>
-        <div class="ans-desc">正確答案：B</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>7.下列何者是可在「學生成績表」中查詢「沒有缺考」學生的「學號及成績」？</div>
-        <div class="opt" data-ans="D">A. SELECT 學號,成績 FROM 學生成績表 WHERE 成績 NOT IS NULL</div>
-        <div class="opt" data-ans="D">B. SELECT 學號,成績 FROM 學生成績表 WHERE 成績>0</div>
-        <div class="opt" data-ans="D">C. SELECT 學號,成績 FROM 學生成績表 WHERE 成績 IS NOT 0</div>
-        <div class="opt" data-ans="D">D. SELECT 學號,成績 FROM 學生成績表 WHERE 成績 IS NOT NULL</div>
-        <div class="ans-desc">正確答案：D<br>解析：判斷空值語法：IS NULL / IS NOT NULL</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>8.在SQL語言中，ORDER BY 成績 Asc 代表何意？</div>
-        <div class="opt" data-ans="D">A. 成績分數轉換Ascii碼</div>
-        <div class="opt" data-ans="D">B. 成績由大至小排序</div>
-        <div class="opt" data-ans="D">C. 成績分數轉換Binary碼</div>
-        <div class="opt" data-ans="D">D. 成績由小至大排序</div>
-        <div class="ans-desc">正確答案：D<br>解析：ASC 遞增(小→大)；DESC 遞減(大→小)</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>9.在SQL語言中，SELECT * 可查詢所有的欄位名稱，請問下列何者為其優點？</div>
-        <div class="opt" data-ans="C">A. 隱藏私人資料</div>
-        <div class="opt" data-ans="C">B. 自行調整欄位順序</div>
-        <div class="opt" data-ans="C">C. 不需輸入全部欄位名稱</div>
-        <div class="opt" data-ans="C">D. 可各別指定欄位別名</div>
-        <div class="ans-desc">正確答案：C</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>10.在SQL語言中，ORDER BY 加哪指令可讓欄位值由大到小排序？</div>
-        <div class="opt" data-ans="B">A. TOP</div>
-        <div class="opt" data-ans="B">B. DESC</div>
-        <div class="opt" data-ans="B">C. ASC</div>
-        <div class="opt" data-ans="B">D. DISTINCT</div>
-        <div class="ans-desc">正確答案：B</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>1.下列何者為非「非集合運算子」？</div>
-        <div class="opt" data-ans="A">A. 交集(Intersection)</div>
-        <div class="opt" data-ans="A">B. 投影(Project)</div>
-        <div class="opt" data-ans="A">C. 合併(Join)</div>
-        <div class="opt" data-ans="A">D. 限制(Restrict)</div>
-        <div class="ans-desc">正確答案：A</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>2.請問關聯式代數 π姓名, 課程名稱(學生選課表) 等同於下列何 SQL 指令？</div>
-        <div class="opt" data-ans="A">A. SELECT 姓名, 課程名稱 FROM 學生選課表</div>
-        <div class="opt" data-ans="A">B. SELECT 姓名, 課程名稱 FROM 學生選課表 ORDER BY 姓名</div>
-        <div class="opt" data-ans="A">C. SELECT * FROM 學生選課表</div>
-        <div class="opt" data-ans="A">D. SELECT 課程名稱, 姓名 FROM 學生選課表</div>
-        <div class="ans-desc">正確答案：A<br>解析：投影對應 SELECT 指定欄位</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>3.請問關聯式代數 [學生表 X 課程表] 等同於下列何 SQL 指令？</div>
-        <div class="opt" data-ans="B">A. SELECT * FROM 學生表*課程表</div>
-        <div class="opt" data-ans="B">B. SELECT * FROM 學生表, 課程表</div>
-        <div class="opt" data-ans="B">C. SELECT * FROM 學生表 & 課程表</div>
-        <div class="opt" data-ans="B">D. SELECT * FROM 學生表×課程表</div>
-        <div class="ans-desc">正確答案：B<br>解析：多表以逗號隔開代表卡氏積</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>4.下列何者不屬於「來源合併」</div>
-        <div class="opt" data-ans="D">A. Join Itself (自我合併)</div>
-        <div class="opt" data-ans="D">B. Inner Join (內部合併)</div>
-        <div class="opt" data-ans="D">C. Outer Join (外部合併)</div>
-        <div class="opt" data-ans="D">D. Cross Join (卡氏積)</div>
-        <div class="ans-desc">正確答案：D</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>5.請問關聯式代數 σ學分數=3(學生選課表) 等同於下列何 SQL 指令？</div>
-        <div class="opt" data-ans="C">A. SELECT 學號 FROM 學生選課表 WHERE 學分數='3'</div>
-        <div class="opt" data-ans="C">B. SELECT 學分數 FROM 學生選課表 WHERE 學分數='3'</div>
-        <div class="opt" data-ans="C">C. SELECT * FROM 學生選課表 WHERE 學分數='3'</div>
-        <div class="opt" data-ans="C">D. SELECT 學分數='3' FROM 學生選課表</div>
-        <div class="ans-desc">正確答案：C<br>解析：選擇運算對應 WHERE 條件，保留所有欄位</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>6.SQL語言中，「From A ,B Where (A.c=B.c)」寫法屬於那種合併方法？</div>
-        <div class="opt" data-ans="C">A. 內部合併(Inner Join)</div>
-        <div class="opt" data-ans="C">B. 自然合併(Natural Join)</div>
-        <div class="opt" data-ans="C">C. 對等合併(Equi-Join)</div>
-        <div class="opt" data-ans="C">D. 外部合併(Outer Join)</div>
-        <div class="ans-desc">正確答案：C</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>7.在SQL語言中，通常兩個資料表找到相同的欄位值，才能做合併運算。請問下列哪一合併運算，不必遵守這項規則？</div>
-        <div class="opt" data-ans="C">A. 自然合併(Natural Join)</div>
-        <div class="opt" data-ans="C">B. 內部合併(Inner Join)</div>
-        <div class="opt" data-ans="C">C. 外部合併(Outer Join)</div>
-        <div class="opt" data-ans="C">D. 對等合併(Equi-Join)</div>
-        <div class="ans-desc">正確答案：C</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>8.請問關聯式代數 [學生表 CROSS JOIN 課程表] 等同於下列何 SQL 指令？</div>
-        <div class="opt" data-ans="A">A. SELECT * FROM 學生表 CROSS JOIN 課程表</div>
-        <div class="opt" data-ans="A">B. SELECT * FROM 學生表 CROSS 課程表 JOIN</div>
-        <div class="opt" data-ans="A">C. SELECT * FROM CROSS 學生表, 課程表 JOIN</div>
-        <div class="opt" data-ans="A">D. SELECT * FROM 學生表 JOIN CROSS 課程表</div>
-        <div class="ans-desc">正確答案：A</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>9.在SQL語言中，兩資料表合併成另一個資料表，其合併條件是透過欄位值關係比較時，此合併稱為？</div>
-        <div class="opt" data-ans="B">A. 外部合併(Outer Join)</div>
-        <div class="opt" data-ans="B">B. 內部合併(Inner Join)</div>
-        <div class="opt" data-ans="B">C. 對等合併(Equi-Join)</div>
-        <div class="opt" data-ans="B">D. 自然合併(Natural Join)</div>
-        <div class="ans-desc">正確答案：B</div>
-    </div>
-
-    <div class="q-box">
-        <div class="q-title"><span class="type">單選 1分</span>10.下列何者為非「集合運算子」？</div>
-        <div class="opt" data-ans="D">A. 聯集(Union)</div>
-        <div class="opt" data-ans="D">B. 差集(Difference)</div>
-        <div class="opt" data-ans="D">C. 交集(Intersection)</div>
-        <div class="opt" data-ans="D">D. 合併(Join)</div>
-        <div class="ans-desc">正確答案：D</div>
-    </div>
+    <h1>關聯式代數 & SQL 隨機題庫</h1>
+    <div id="questions-container"></div>
 
 <script>
-const opts = document.querySelectorAll('.opt');
-opts.forEach(opt => {
-    opt.addEventListener('click',function(){
-        const parent = this.closest('.q-box');
-        const allOpt = parent.querySelectorAll('.opt');
-        const rightAns = this.dataset.ans;
-        const desc = parent.querySelector('.ans-desc');
-        allOpt.forEach(o=>{
-            o.classList.remove('correct','error');
-        })
-        let userAns = this.textContent.charAt(0);
-        if(rightAns.includes(userAns)){
-            this.classList.add('correct');
-        }else{
-            this.classList.add('error');
-            allOpt.forEach(o=>{
-                if(rightAns.includes(o.textContent.charAt(0))){
-                    o.classList.add('correct');
-                }
-            })
-        }
-        desc.style.display = 'block';
-    })
-})
+// 題目資料庫
+const allQuestions = [
+    {
+        type: "單選 1分",
+        title: "請問如果關聯表R的值組有3個，關聯表S的值組有2個，則這兩個關聯表進行卡氏積(Cartesian Product; R X S ) 運算結果的關聯表擁有幾個值組？",
+        options: ["A. 5", "B. 3", "C. 6", "D. 2"],
+        answer: "C",
+        desc: "正確答案：C<br>解析：卡氏積值組數 = R值組數 × S值組數 = 3×2=6"
+    },
+    {
+        type: "單選 1分",
+        title: "關於「關聯式代數」的敘述，下列何者錯誤？",
+        options: ["A. 強調如何取得資料的過程", "B. 用來描述如何產生查詢結果的步驟", "C. 較低階的、程序性的、規範性之抽象的查詢語言", "D. 不需明白地指出運算的順序"],
+        answer: "D",
+        desc: "正確答案：D<br>解析：關聯式代數屬程序性語言，必須明確指定運算順序。"
+    },
+    {
+        type: "單選 1分",
+        title: "若在關聯 R中選取想要的欄位A，請問其關聯式代數為何？",
+        options: ["A. RA(π)", "B. πA(R)", "C. Aπ(R)", "D. AR(π)"],
+        answer: "B",
+        desc: "正確答案：B<br>解析：投影運算語法：π欄位名(關聯表)"
+    },
+    {
+        type: "單選 1分",
+        title: "請問下列哪一個關聯式代數運算子是用來從資料表中選選擇出許多「欄位」後，再重新組成一個新的關聯？",
+        options: ["A. 合併", "B. 差集", "C. 投影", "D. 限制"],
+        answer: "C",
+        desc: "正確答案：C<br>解析：投影(π)：選取欄位(垂直篩選)；限制/選擇(σ)：選取值組(水平篩選)"
+    },
+    {
+        type: "單選 1分",
+        title: "若A={1,2,3,4}，B={3,4,5,6}，則A∪B=？",
+        options: ["A. {1,2,5,6}", "B. {3,4}", "C. {1,2,3,4,5,6}", "D. {1,2, }"],
+        answer: "C",
+        desc: "正確答案：C<br>解析：聯集(∪)取兩集合所有不重複元素"
+    },
+    {
+        type: "複選 1分",
+        title: "「關聯式代數運算子」中，「投影操作」與「選擇操作」的敘述，下列何者正確？",
+        options: ["A. 「投影操作」是用來取得原關聯表R記錄的「垂直」子集合", "B. 「投影操作」會使得值組的數目會大於或等於原有關聯的值組數目", "C. 「選擇操作」是用來取得原關聯表R記錄的「水平」子集合", "D. 「選擇操作」會使得值組的數目會少於或等於原有關聯的值組數目"],
+        answer: "ACD",
+        desc: "正確答案：ACD<br>解析：投影可能去除重複值組，數量會 ≤ 原本數量，故B錯誤"
+    },
+    {
+        type: "單選 1分",
+        title: "若在關聯 R 中選擇滿足條件P 的所有值組，請問其關聯式代數為何？",
+        options: ["A. σP(R)", "B. RP(σ)", "C. σR(P)", "D. Pσ(R)"],
+        answer: "A",
+        desc: "正確答案：A<br>解析：選擇(限制)運算語法：σ條件(關聯表)"
+    },
+    {
+        type: "單選 1分",
+        title: "請問下列哪一個並非關聯式代數基本運算子？",
+        options: ["A. 交集", "B. 卡氏積", "C. 聯集", "D. 差集"],
+        answer: "A",
+        desc: "正確答案：A<br>解析：關聯式代數5大基本運算：選擇、投影、卡氏積、聯集、差集；交集可由基本運算組合而成"
+    },
+    {
+        type: "單選 1分",
+        title: "下列何者不屬於關聯式代數的運算子？",
+        options: ["A. 合併", "B. 投射", "C. 交集", "D. 連結"],
+        answer: "D",
+        desc: "正確答案：D"
+    },
+    {
+        type: "單選 1分",
+        title: "請問下列哪一個關聯式代數運算子是用來從資料表中選選擇出「值組」後，再重新組成一個新的關聯？",
+        options: ["A. 限制", "B. 合併", "C. 投影", "D. 差集"],
+        answer: "A",
+        desc: "正確答案：A<br>解析：限制(選擇)負責篩選「值組(列)」"
+    },
+    {
+        type: "單選 2分",
+        title: "下列何者是用來定義資料庫的結構、欄位型態及長度？",
+        options: ["A. DLL", "B. DML", "C. DDL", "D. DCL"],
+        answer: "C",
+        desc: "正確答案：C<br>解析：DDL 資料定義語言，負責建立/修改資料庫結構"
+    },
+    {
+        type: "單選 2分",
+        title: "下列何者不是結構化查詢語言(Structured Query Language, SQL)提供的語言？",
+        options: ["A. DDL", "B. DML", "C. DLL", "D. DCL"],
+        answer: "C",
+        desc: "正確答案：C<br>解析：SQL包含DDL、DML、DCL、TCL，無DLL"
+    },
+    {
+        type: "單選 2分",
+        title: "下列何者是用來「操作」資料庫的新增資料、修改資料、刪除資料、查詢資料等功能？",
+        options: ["A. DDL", "B. DLL", "C. DCL", "D. DML"],
+        answer: "D",
+        desc: "正確答案：D<br>解析：DML 資料操作語言，負責增刪改查"
+    },
+    {
+        type: "單選 2分",
+        title: "請問下列何者不是DML資料表操作指令？",
+        options: ["A. INSERT", "B. CREATE", "C. UPDATE", "D. DELETE"],
+        answer: "B",
+        desc: "正確答案：B<br>解析：CREATE 屬DDL(建立資料表)"
+    },
+    {
+        type: "單選 2分",
+        title: "有關「SQL」的敘述，下列何者錯誤？",
+        options: ["A. 是關聯式資料庫的標準語言", "B. 為大數據資料庫使用的共通語言", "C. Structured Query Language的簡稱", "D. 大部份關聯式資料庫管理系統支援SQL"],
+        answer: "B",
+        desc: "正確答案：B"
+    },
+    {
+        type: "單選 1分",
+        title: "在SQL語言中，SELECT...FROM...WHERE 之 WHERE，其主要的用途為何",
+        options: ["A. 選擇資料庫名稱", "B. 選擇資料表名稱", "C. 選擇資料記錄", "D. 選擇欄位串列"],
+        answer: "C",
+        desc: "正確答案：C<br>解析：WHERE 依條件過濾資料列(記錄)"
+    },
+    {
+        type: "單選 1分",
+        title: "在SQL語言中，關於SELECT指令之敘述，何者錯誤？",
+        options: ["A. From後面接資料表名稱", "B. \"*\"表示列印出所有的欄位", "C. Having條件式可單獨存在", "D. Where後面要接條件式(它包括了各種運算子)"],
+        answer: "C",
+        desc: "正確答案：C<br>解析：HAVING 必須搭配 GROUP BY 使用，無法單獨存在"
+    },
+    {
+        type: "單選 1分",
+        title: "「SELECT 學號, 姓名, 性別, 科系名稱 系名 FROM 學生資料表」此指令執行結果之顯示欄位為何？",
+        options: ["A. 學號 姓名 性別 科系名稱", "B. 學號 姓名 性別 系名", "C. 學號 姓名 性別 科系名稱 系名", "D. 學號 姓名 性別"],
+        answer: "B",
+        desc: "正確答案：B<br>解析：欄位 科系名稱 系名 代表設定別名為「系名」"
+    },
+    {
+        type: "單選 1分",
+        title: "下列何者可在「銷售表」中查詢「有賣出產品」員工的「編號」？",
+        options: ["A. SELECT COUNT(*) FROM 銷售表", "B. SELECT DISTINCT 編號 FROM 銷售表", "C. SELECT * FROM 銷售表", "D. SELECT 編號 FROM 銷售表"],
+        answer: "B",
+        desc: "正確答案：B<br>解析：DISTINCT 去除重複編號"
+    },
+    {
+        type: "單選 1分",
+        title: "在SQL語言中，請問是使用那一個子句來過濾資料表中的記錄是否符合條件？",
+        options: ["A. SELECT", "B. WHERE", "C. ORDER BY", "D. FROM"],
+        answer: "B",
+        desc: "正確答案：B"
+    },
+    {
+        type: "單選 1分",
+        title: "如果想查詢「學生成績表」中「成績」不及格名單，請問下列何者是正確指令？",
+        options: ["A. SELECT * FROM 學生成績表 WHERE 成績<=60", "B. SELECT * FROM 學生成績表 WHERE NOT 成績>=60", "C. SELECT * FROM 學生成績表 WHERE NOT 成績>60", "D. SELECT * FROM 學生成績表 WHERE 成績<>60"],
+        answer: "B",
+        desc: "正確答案：B"
+    },
+    {
+        type: "單選 1分",
+        title: "下列何者是可在「學生成績表」中查詢「沒有缺考」學生的「學號及成績」？",
+        options: ["A. SELECT 學號,成績 FROM 學生成績表 WHERE 成績 NOT IS NULL", "B. SELECT 學號,成績 FROM 學生成績表 WHERE 成績>0", "C. SELECT 學號,成績 FROM 學生成績表 WHERE 成績 IS NOT 0", "D. SELECT 學號,成績 FROM 學生成績表 WHERE 成績 IS NOT NULL"],
+        answer: "D",
+        desc: "正確答案：D<br>解析：判斷空值語法：IS NULL / IS NOT NULL"
+    },
+    {
+        type: "單選 1分",
+        title: "在SQL語言中，ORDER BY 成績 Asc 代表何意？",
+        options: ["A. 成績分數轉換Ascii碼", "B. 成績由大至小排序", "C. 成績分數轉換Binary碼", "D. 成績由小至大排序"],
+        answer: "D",
+        desc: "正確答案：D<br>解析：ASC 遞增(小→大)；DESC 遞減(大→小)"
+    },
+    {
+        type: "單選 1分",
+        title: "在SQL語言中，SELECT * 可查詢所有的欄位名稱，請問下列何者為其優點？",
+        options: ["A. 隱藏私人資料", "B. 自行調整欄位順序", "C. 不需輸入全部欄位名稱", "D. 可各別指定欄位別名"],
+        answer: "C",
+        desc: "正確答案：C"
+    },
+    {
+        type: "單選 1分",
+        title: "在SQL語言中，ORDER BY 加哪指令可讓欄位值由大到小排序？",
+        options: ["A. TOP", "B. DESC", "C. ASC", "D. DISTINCT"],
+        answer: "B",
+        desc: "正確答案：B"
+    },
+    {
+        type: "單選 1分",
+        title: "下列何者為非「非集合運算子」？",
+        options: ["A. 交集(Intersection)", "B. 投影(Project)", "C. 合併(Join)", "D. 限制(Restrict)"],
+        answer: "A",
+        desc: "正確答案：A"
+    },
+    {
+        type: "單選 1分",
+        title: "請問關聯式代數 π姓名, 課程名稱(學生選課表) 等同於下列何 SQL 指令？",
+        options: ["A. SELECT 姓名, 課程名稱 FROM 學生選課表", "B. SELECT 姓名, 課程名稱 FROM 學生選課表 ORDER BY 姓名", "C. SELECT * FROM 學生選課表", "D. SELECT 課程名稱, 姓名 FROM 學生選課表"],
+        answer: "A",
+        desc: "正確答案：A<br>解析：投影對應 SELECT 指定欄位"
+    },
+    {
+        type: "單選 1分",
+        title: "請問關聯式代數 [學生表 X 課程表] 等同於下列何 SQL 指令？",
+        options: ["A. SELECT * FROM 學生表*課程表", "B. SELECT * FROM 學生表, 課程表", "C. SELECT * FROM 學生表 & 課程表", "D. SELECT * FROM 學生表×課程表"],
+        answer: "B",
+        desc: "正確答案：B<br>解析：多表以逗號隔開代表卡氏積"
+    },
+    {
+        type: "單選 1分",
+        title: "下列何者不屬於「來源合併」",
+        options: ["A. Join Itself (自我合併)", "B. Inner Join (內部合併)", "C. Outer Join (外部合併)", "D. Cross Join (卡氏積)"],
+        answer: "D",
+        desc: "正確答案：D"
+    },
+    {
+        type: "單選 1分",
+        title: "請問關聯式代數 σ學分數=3(學生選課表) 等同於下列何 SQL 指令？",
+        options: ["A. SELECT 學號 FROM 學生選課表 WHERE 學分數='3'", "B. SELECT 學分數 FROM 學生選課表 WHERE 學分數='3'", "C. SELECT * FROM 學生選課表 WHERE 學分數='3'", "D. SELECT 學分數='3' FROM 學生選課表"],
+        answer: "C",
+        desc: "正確答案：C<br>解析：選擇運算對應 WHERE 條件，保留所有欄位"
+    },
+    {
+        type: "單選 1分",
+        title: "SQL語言中，「From A ,B Where (A.c=B.c)」寫法屬於那種合併方法？",
+        options: ["A. 內部合併(Inner Join)", "B. 自然合併(Natural Join)", "C. 對等合併(Equi-Join)", "D. 外部合併(Outer Join)"],
+        answer: "C",
+        desc: "正確答案：C"
+    },
+    {
+        type: "單選 1分",
+        title: "在SQL語言中，通常兩個資料表找到相同的欄位值，才能做合併運算。請問下列哪一合併運算，不必遵守這項規則？",
+        options: ["A. 自然合併(Natural Join)", "B. 內部合併(Inner Join)", "C. 外部合併(Outer Join)", "D. 對等合併(Equi-Join)"],
+        answer: "C",
+        desc: "正確答案：C"
+    },
+    {
+        type: "單選 1分",
+        title: "請問關聯式代數 [學生表 CROSS JOIN 課程表] 等同於下列何 SQL 指令？",
+        options: ["A. SELECT * FROM 學生表 CROSS JOIN 課程表", "B. SELECT * FROM 學生表 CROSS 課程表 JOIN", "C. SELECT * FROM CROSS 學生表, 課程表 JOIN", "D. SELECT * FROM 學生表 JOIN CROSS 課程表"],
+        answer: "A",
+        desc: "正確答案：A"
+    },
+    {
+        type: "單選 1分",
+        title: "在SQL語言中，兩資料表合併成另一個資料表，其合併條件是透過欄位值關係比較時，此合併稱為？",
+        options: ["A. 外部合併(Outer Join)", "B. 內部合併(Inner Join)", "C. 對等合併(Equi-Join)", "D. 自然合併(Natural Join)"],
+        answer: "B",
+        desc: "正確答案：B"
+    },
+    {
+        type: "單選 1分",
+        title: "下列何者為非「集合運算子」？",
+        options: ["A. 聯集(Union)", "B. 差集(Difference)", "C. 交集(Intersection)", "D. 合併(Join)"],
+        answer: "D",
+        desc: "正確答案：D"
+    }
+];
+
+// 隨機打亂題目順序的函數
+function shuffleArray(array) {
+    let newArray = [...array];
+    for (let i = newArray.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [newArray[i], newArray[j]] = [newArray[j], newArray[i]];
+    }
+    return newArray;
+}
+
+// 生成題目HTML
+function renderQuestions() {
+    const container = document.getElementById('questions-container');
+    const shuffledQuestions = shuffleArray(allQuestions);
+
+    shuffledQuestions.forEach((q, index) => {
+        const qBox = document.createElement('div');
+        qBox.className = 'q-box';
+
+        const qTitle = document.createElement('div');
+        qTitle.className = 'q-title';
+        qTitle.innerHTML = `<span class="type">${q.type}</span>${index + 1}. ${q.title}`;
+        qBox.appendChild(qTitle);
+
+        q.options.forEach(opt => {
+            const optEl = document.createElement('div');
+            optEl.className = 'opt';
+            optEl.textContent = opt;
+            optEl.dataset.answer = q.answer;
+            optEl.addEventListener('click', handleAnswerClick);
+            qBox.appendChild(optEl);
+        });
+
+        const desc = document.createElement('div');
+        desc.className = 'ans-desc';
+        desc.innerHTML = q.desc;
+        qBox.appendChild(desc);
+
+        container.appendChild(qBox);
+    });
+}
+
+// 點選選項的處理函數
+function handleAnswerClick() {
+    const parent = this.closest('.q-box');
+    const allOpts = parent.querySelectorAll('.opt');
+    const rightAns = this.dataset.answer;
+    const desc = parent.querySelector('.ans-desc');
+
+    allOpts.forEach(o => {
+        o.classList.remove('correct', 'error');
+    });
+
+    const userAns = this.textContent.charAt(0);
+    if (rightAns.includes(userAns)) {
+        this.classList.add('correct');
+    } else {
+        this.classList.add('error');
+        allOpts.forEach(o => {
+            if (rightAns.includes(o.textContent.charAt(0))) {
+                o.classList.add('correct');
+            }
+        });
+    }
+    desc.style.display = 'block';
+}
+
+// 頁面載入時渲染題目
+window.onload = renderQuestions;
 </script>
 </body>
 </html>
